@@ -1,4 +1,7 @@
 
+# Lessons Index DRAFT
+Source pool for the book. Not a chapter. Append entries, tag them, and
+promote them into numbered chapters. Do not edit chapter files from here.
 
 11.30.26 Lessons for the book
 
@@ -26,4 +29,16 @@ Mathematics: The placeholder is a solvable game. Whoever moves the total to 1, 5
 Adaptable section: Bots take over for disconnected humans. Players, bots and engines are all swappable parts behind a stable interface.
 
 ---
+
+more:
+
+https://medium.com/operations-research-gig/optimization-technologies-engines-of-performance-ea6aa1eddb5c?sk=a55f7ab3a3fd9009a40ac25c2b5287cd
+
+https://medium.com/operations-research-gig/the-rise-of-the-master-query-how-global-data-fabric-is-powering-the-ultimate-ai-collab-8eea1e7ebdc5
+
+https://medium.com/operations-research-gig/applying-optimization-metrics-across-industries-fab2280c743f
+
+--- 
+
+
 

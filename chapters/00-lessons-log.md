@@ -2,9 +2,9 @@
 
 11.30.26 Lessons for the book
 
-05-software-engineering.md: Castle-Go as a case study. Cover the swappable engine contract, the placeholder-first approach, the scaffold script, and the zip-versus-clone divergence.
-04-optimization.md: The queue-timeout tradeoff and the "race to 21" winning-positions example go here. Positions that are 1 mod 4 (1, 5, 9, 13, 17) are the losing ones for the player to move, which leads into minimax.
-09-emerging-fields.md: The bot-takes-over-a-disconnected-seat idea fits the adaptable-systems thread. 
+- 05-software-engineering.md: Castle-Go as a case study. Cover the swappable engine contract, the placeholder-first approach, the scaffold script, and the zip-versus-clone divergence.
+- 04-optimization.md: The queue-timeout tradeoff and the "race to 21" winning-positions example go here. Positions that are 1 mod 4 (1, 5, 9, 13, 17) are the losing ones for the player to move, which leads into minimax.
+- 09-emerging-fields.md: The bot-takes-over-a-disconnected-seat idea fits the adaptable-systems thread. 
 
 ## Design architectures:
 
